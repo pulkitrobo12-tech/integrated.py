@@ -1,3 +1,5 @@
+pip install opencv-python 
+
 import cv2
 import streamlit as st
 cap = cv2.VideoCapture(0)
