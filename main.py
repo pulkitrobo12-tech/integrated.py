@@ -7,5 +7,6 @@ while True:
 
     cv2.imshow("Camera", frame)
 
-    if cv2.waitkey(1)==32
+    if cv2.waitkey(1)==32:
+        
       cv2.imwrite('my photo',frame)
